@@ -1,0 +1,106 @@
+html{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffc5c1;
+    font-family: Helvetica, sans-serif;
+    background-image: url(../img/mulherMaquiada.png); 
+    background-repeat: no-repeat; 
+    background-size: contain; 
+    background-position: bottom right;
+}
+.containerLogin{
+    background-color: #a75293;
+    width: 650px;
+    height: 450px;
+    border-radius: 15px;
+    display: flex;
+    box-shadow: 0px 0px 10px #a75293;
+    
+}
+.containerInputLogin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.containerInputLogin form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #fff;
+    
+}
+.containerInputLogin h1{
+   align-self: center;  
+    font-size: 35px;
+    margin-bottom: 30px;
+    margin-top: 0px;
+} 
+.containerInputplace{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;  
+    margin-bottom: 15px;
+}
+.containerInputplace input{
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    color: #a75293;
+    font-size: 15px;
+    outline: none;
+}
+.containerInputplace label{
+    display: flex;
+    font-size: 20px;
+    padding-top: 10px;
+}
+.containerInputplaceName{
+    display: flex;
+    gap:22px;
+}
+.containerInputplaceEmail {
+    display: flex;
+    gap: 110px;
+}
+.containerInputplaceSenha{
+    display: flex;
+    gap: 109px;
+}
+.containerInputplaceConfirmSenha{
+    display: flex;
+}
+.containerButton{
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+    justify-content: center;
+}
+.containerButton button{
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #a75293;
+    font-size: 20px;
+    cursor: pointer;
+    width: 115px;
+    text-align: center;
+}
+.containerButton a{
+    text-decoration: none;
+    color: #a75293;;
+    font-size: 20px;
+    padding-top: 6px;
+}
+.containerImage{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
